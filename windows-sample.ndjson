@@ -1,0 +1,8 @@
+{ "index": { "_index": "logs-windows-sample-0001" } }
+{ "@timestamp": "2025-01-01T10:00:00Z", "event.code": 4625, "winlog.channel": "Security", "user.name": "labuser", "source.ip": "203.0.113.10", "event.outcome": "failure", "message": "An account failed to log on." }
+{ "index": { "_index": "logs-windows-sample-0001" } }
+{ "@timestamp": "2025-01-01T10:00:30Z", "event.code": 4625, "winlog.channel": "Security", "user.name": "labuser", "source.ip": "203.0.113.10", "event.outcome": "failure", "message": "An account failed to log on." }
+{ "index": { "_index": "logs-windows-sample-0001" } }
+{ "@timestamp": "2025-01-01T10:01:00Z", "event.code": 4624, "winlog.channel": "Security", "user.name": "labuser", "source.ip": "203.0.113.10", "event.outcome": "success", "message": "An account was successfully logged on." }
+{ "index": { "_index": "logs-windows-sample-0001" } }
+{ "@timestamp": "2025-01-01T11:00:00Z", "event.code": 4672, "winlog.channel": "Security", "user.name": "administrator", "event.outcome": "success", "message": "Special privileges assigned to new logon." }

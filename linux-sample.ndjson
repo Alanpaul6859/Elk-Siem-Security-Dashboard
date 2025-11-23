@@ -1,0 +1,8 @@
+{ "index": { "_index": "logs-linux-sample-0001" } }
+{ "@timestamp": "2025-01-01T09:55:00Z", "event.dataset": "system.auth", "system.auth.ssh.event": "Failed password", "user.name": "root", "source.ip": "198.51.100.20", "message": "Failed password for root from 198.51.100.20 port 54321 ssh2" }
+{ "index": { "_index": "logs-linux-sample-0001" } }
+{ "@timestamp": "2025-01-01T09:55:10Z", "event.dataset": "system.auth", "system.auth.ssh.event": "Failed password", "user.name": "root", "source.ip": "198.51.100.20", "message": "Failed password for root from 198.51.100.20 port 54322 ssh2" }
+{ "index": { "_index": "logs-linux-sample-0001" } }
+{ "@timestamp": "2025-01-01T09:56:00Z", "event.dataset": "system.auth", "system.auth.ssh.event": "Accepted password", "user.name": "root", "source.ip": "198.51.100.20", "message": "Accepted password for root from 198.51.100.20 port 54323 ssh2" }
+{ "index": { "_index": "logs-linux-sample-0001" } }
+{ "@timestamp": "2025-01-01T12:00:00Z", "event.dataset": "system.auth", "message": "session opened for user root", "user.name": "admin", "source.ip": "10.0.0.5" }

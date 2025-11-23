@@ -1,0 +1,34 @@
+filebeat.inputs:
+  - type: filestream
+    id: network-logs
+    enabled: true
+    paths:
+      - /var/log/network/*.json
+    parsers:
+      - ndjson:
+          keys_under_root: true
+          overwrite_keys: true
+    fields:
+      log_type: network_flow
+    fields_under_root: true
+
+processors:
+  - add_host_metadata: {}
+  - add_cloud_metadata: {}
+  - rename:
+      fields:
+        - from: "src_ip"
+          to: "source.ip"
+        - from: "dst_ip"
+          to: "destination.ip"
+        - from: "dst_port"
+          to: "destination.port"
+        - from: "bytes"
+          to: "network.bytes"
+      ignore_missing: true
+      fail_on_error: false
+
+output.elasticsearch:
+  hosts: ["http://localhost:9200"]
+  username: "elastic"
+  password: "changeme"

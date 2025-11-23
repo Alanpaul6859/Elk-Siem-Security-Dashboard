@@ -1,0 +1,16 @@
+winlogbeat.event_logs:
+  - name: Security
+    ignore_older: 168h
+    event_id: 4624, 4625, 4672, 4688, 4728, 4729, 4732, 4733
+
+processors:
+  - add_host_metadata: {}
+  - add_cloud_metadata: {}
+  - add_labels:
+      labels:
+        log_type: windows_security
+
+output.elasticsearch:
+  hosts: ["http://YOUR_ELASTIC_HOST:9200"]
+  username: "elastic"
+  password: "changeme"

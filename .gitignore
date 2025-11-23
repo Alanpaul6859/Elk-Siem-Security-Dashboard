@@ -1,0 +1,8 @@
+# Ignore local env files
+.env
+.es-data/
+*.log
+*.tmp
+.DS_Store
+.idea/
+.vscode/

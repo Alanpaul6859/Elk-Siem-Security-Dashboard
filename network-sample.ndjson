@@ -1,0 +1,4 @@
+{ "index": { "_index": "logs-network-sample-0001" } }
+{ "@timestamp": "2025-01-01T13:00:00Z", "event.dataset": "network_traffic", "source.ip": "10.0.0.5", "destination.ip": "203.0.113.200", "destination.port": 443, "network.direction": "outbound", "network.bytes": 150000000 }
+{ "index": { "_index": "logs-network-sample-0001" } }
+{ "@timestamp": "2025-01-01T13:05:00Z", "event.dataset": "network_traffic", "source.ip": "10.0.0.10", "destination.ip": "198.51.100.100", "destination.port": 22, "network.direction": "outbound", "network.bytes": 200000000 }
